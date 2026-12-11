@@ -1,0 +1,35 @@
+# CyberKavach Deepfake Detection - MINIMAL
+# For deepfake detection only (without blockchain)
+# Python 3.10+ Required
+# Install: pip install -r requirements-deepfake-only.txt
+
+# ==================== CORE FRAMEWORKS ====================
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+
+# ==================== IMAGE & VIDEO PROCESSING ====================
+opencv-python==4.8.1.78
+Pillow==10.1.0
+scikit-image==0.22.0
+
+# ==================== DEEP LEARNING ====================
+torch==2.1.1
+torchvision==0.16.1
+transformers==4.35.2
+timm==0.9.12
+
+# ==================== AUDIO PROCESSING ====================
+librosa==0.10.0
+soundfile==0.12.1
+scipy==1.11.4
+
+# ==================== DATA & NUMERICAL ====================
+numpy==1.26.2
+pandas==2.1.3
+scikit-learn==1.3.2
+
+# ==================== UTILITIES ====================
+python-multipart==0.0.6
+tqdm==4.66.1
+joblib==1.3.2
